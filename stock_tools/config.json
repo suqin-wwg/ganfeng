@@ -1,0 +1,38 @@
+{
+  "stock_code": "002460",
+  "stock_name": "Ganfeng Lithium",
+  "secid": "0.002460",
+  "auto_update_levels": true,
+  "poll_interval_sec": 30,
+  "alert_cooldown_sec": 300,
+  "log_file": "ganfeng_trades.log",
+  "trade_log_file": "ganfeng_trade_signals.log",
+  "levels": {
+    "stop_loss": 69.64,
+    "strong_support": 69.99,
+    "support_zone": [
+      69.99,
+      71.3
+    ],
+    "pivot_low_30m": 71.3,
+    "pivot_high_30m": 71.79,
+    "pivot_low_60m": 71.13,
+    "pivot_high_60m": 72.77,
+    "resistance": [
+      71.3,
+      71.79,
+      71.95
+    ],
+    "daily_high_ref": 91.67
+  },
+  "t_trading": {
+    "sell_on_resistance": true,
+    "buy_on_support": true,
+    "morning_trap_window": [
+      "09:45",
+      "11:00"
+    ],
+    "afternoon_caution_after": "14:00"
+  },
+  "levels_updated_at": "2026-06-01 14:52:44"
+}
